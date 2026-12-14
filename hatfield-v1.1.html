@@ -35,7 +35,6 @@
         <meta name="color:Footer Background" content="#ffffff" />
         <meta name="color:Footer Text" content="#000000" />
         
-        <meta name="text:Default Homepage Tag" content="">
         <meta name="text:Footer Text" content="">
         <meta name="text:&#x2584;&#x2580;&#x2584;&#x2580; Text Sizes &#x2580;&#x2584;&#x2580;&#x2584;" content="">
         <meta name="text:Font Size" content="16px" />
@@ -2741,14 +2740,6 @@
      <a href="https://stashthemes.com/themes/hatfield/" target=""_blank>Install Theme</a>
  </div>
 
-    {block:ifDefaultHomepageTag}
-        {block:IndexPage}<script type="text/javascript">
-        var url = location.href;
-            if (url == "{BlogURL}") {
-            window.location = "{BlogURL}tagged/{text:Default Homepage Tag}";
-        }
-        </script>{/block:IndexPage}
-    {/block:ifDefaultHomepageTag}
 
     <div id="preloader"><div id="loader"><div class="loading-icon"></div></div></div>
     
